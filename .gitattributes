@@ -1,0 +1,3 @@
+* text=auto eol=lf
+*.L5X text eol=crlf
+*.l5x text eol=crlf

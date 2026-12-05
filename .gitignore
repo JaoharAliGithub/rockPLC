@@ -1,0 +1,56 @@
+# Build output (presets build into build/<preset>/)
+build/
+out/
+cmake-build-*/
+
+# In-source CMake artifacts, in case someone runs `cmake .` by accident
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+_deps/
+build.ninja
+.ninja_*
+Makefile
+compile_commands.json
+
+# Personal preset overrides
+CMakeUserPresets.json
+
+# Compiled objects and binaries
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+*.out
+*.pdb
+
+# Tool caches (.clangd/ is the cache dir; the .clangd config file is kept)
+.cache/
+.clangd/
+
+# Local formatter / linter config, kept on disk only
+.clang-format
+.clang-tidy
+.clangd
+.editorconfig
+.prettierrc.json
+.prettierignore
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node (only if prettier is run from the CLI)
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
