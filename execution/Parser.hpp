@@ -231,11 +231,9 @@ inline std::vector<ParsedRoutine> load_l5x(const std::string &path) {
   pugi::xml_node programs = controller.child("Programs");
   for (pugi::xml_node prog = programs.child("Program"); prog;
        prog = prog.next_sibling("Program")) {
-
     pugi::xml_node routines = prog.child("Routines");
     for (pugi::xml_node rout = routines.child("Routine"); rout;
          rout = rout.next_sibling("Routine")) {
-
       if (std::string(rout.attribute("Type").value()) != "RLL")
         continue; // not ladder
 
@@ -246,7 +244,6 @@ inline std::vector<ParsedRoutine> load_l5x(const std::string &path) {
       pugi::xml_node content = rout.child("RLLContent");
       for (pugi::xml_node rung = content.child("Rung"); rung;
            rung = rung.next_sibling("Rung")) {
-
         ParsedRung parsed;
         parsed.number = rung.attribute("Number").as_int();
 
